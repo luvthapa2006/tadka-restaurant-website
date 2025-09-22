@@ -1,5 +1,5 @@
 import { Link, useLocation } from "react-router-dom";
-import ThemeToggle from "./ThemeToggle";
+
 import { Button } from "@/components/ui/button";
 import { useEffect, useState } from "react";
 import { Menu, X } from 'lucide-react'; // Import icons for the hamburger menu
@@ -69,7 +69,7 @@ export default function Navbar() {
           </div>
           
           <div className="flex items-center gap-2">
-            <ThemeToggle />
+            
             <Button asChild className="hidden sm:inline-flex bg-primary hover:bg-primary/90">
               <Link to="/reservations">Book a Table</Link>
             </Button>
