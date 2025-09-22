@@ -5,7 +5,7 @@ const testimonials = [
   {
     name: "Aarav",
     quote:
-      "Absolutely loved the flavors at Tadka. The butter chicken was rich and the naan was perfectly fluffy!",
+      "Absolutely loved the flavors at Clement. The butter chicken was rich and the naan was perfectly fluffy!",
   },
   {
     name: "Maya",

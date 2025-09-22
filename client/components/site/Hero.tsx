@@ -18,7 +18,7 @@ export default function Hero() {
           transition={{ duration: 0.7 }}
           className="font-display text-5xl md:text-7xl font-extrabold tracking-tight"
         >
-          Tadka
+          Clement
         </motion.h1>
         <motion.p
           initial={{ opacity: 0, y: 20 }}

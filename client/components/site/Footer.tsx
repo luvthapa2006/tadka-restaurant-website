@@ -6,7 +6,7 @@ export default function Footer() {
     <footer className="border-t border-border bg-card/50">
       <div className="container mx-auto grid gap-8 py-10 md:grid-cols-3">
         <div>
-          <h3 className="font-display text-xl font-semibold">Tadka</h3>
+          <h3 className="font-display text-xl font-semibold">Clement</h3>
           <p className="max-w-sm mt-2 text-sm text-muted-foreground">
             Modern Indian restaurant serving vibrant flavors and a stylish dining experience.
           </p>
@@ -20,7 +20,7 @@ export default function Footer() {
               <a href="tel:+919873312273" className="hover:text-primary">+91 9873312273</a>
             </li>
             <li>
-              <a href="mailto:tadka@gmail.com" className="hover:text-primary">tadka@gmail.com</a>
+              <a href="mailto:clement@gmail.com" className="hover:text-primary">clement@gmail.com</a>
             </li>
           </ul>
         </div>
@@ -41,7 +41,7 @@ export default function Footer() {
         </div>
       </div>
       <div className="border-t border-border py-4 text-center text-xs text-muted-foreground">
-        © {new Date().getFullYear()} Tadka. All rights reserved.
+        © {new Date().getFullYear()} Clement. All rights reserved.
       </div>
     </footer>
   );

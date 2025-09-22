@@ -7,7 +7,7 @@ export default function About() {
         <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
           <h2 className="font-display text-3xl md:text-4xl font-bold">Our Story</h2>
           <p className="mt-4 text-muted-foreground">
-            At Tadka, we celebrate the timeless art of Indian cooking. From fragrant spices to slow-cooked curries,
+            At Clement, we celebrate the timeless art of Indian cooking. From fragrant spices to slow-cooked curries,
             every dish is a tribute to tradition with a modern twist.
           </p>
           <ul className="mt-6 grid gap-3 text-sm">

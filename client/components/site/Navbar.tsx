@@ -55,7 +55,7 @@ export default function Navbar() {
         <nav className="container mx-auto flex h-16 items-center justify-between gap-4">
           <Link to="/" className="inline-flex items-baseline gap-2" onClick={closeMenu}>
             <span className="inline-block h-8 w-8 rounded-md bg-gradient-to-tr from-primary to-accent" aria-hidden="true" />
-            <span className="font-display text-2xl font-extrabold tracking-tight">Tadka</span>
+            <span className="font-display text-2xl font-extrabold tracking-tight">Clement</span>
           </Link>
           
           {/* Desktop Navigation */}
